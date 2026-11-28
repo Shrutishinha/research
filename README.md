@@ -6,6 +6,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=EC4899&center=true&vCenter=true&width=700&lines=AI-Powered+Employee+Information+Management;Retrieval-Augmented+Generation+(RAG);Semantic+Search+%7C+NLP+%7C+LLMs;Context-Aware+Organizational+Knowledge" alt="Animated typing header" />
 <br/>
 
+
 **AI · NLP · Semantic Search · Intelligent Knowledge Management**
 
 <br/>
